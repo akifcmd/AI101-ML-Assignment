@@ -1,0 +1,29 @@
+# Data files (do NOT commit datasets > 50 MB)
+data/*.csv
+data/*.tsv
+data/*.xlsx
+data/*.json
+data/cache/
+*.h5
+*.pt
+*.pkl
+*.pth
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large model files
+*.bin
+*.safetensors
